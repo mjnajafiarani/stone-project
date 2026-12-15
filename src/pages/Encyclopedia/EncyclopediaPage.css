@@ -1,0 +1,115 @@
+.encyclopedia-page {
+  overflow: clip;
+}
+
+.encyclopedia-hero::after {
+  position: absolute;
+  z-index: -1;
+  inset: auto auto -13rem -9rem;
+  width: 30rem;
+  height: 30rem;
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 9999px;
+  content: "";
+  pointer-events: none;
+}
+
+.encyclopedia-stone-card__visual {
+  position: relative;
+  height: 12.5rem;
+  overflow: hidden;
+  isolation: isolate;
+  background-color: #e8e3d8;
+}
+
+.encyclopedia-stone-card__visual::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-bottom: 1px solid rgb(21 60 50 / 8%);
+  content: "";
+  pointer-events: none;
+}
+
+.encyclopedia-stone-card__texture {
+  position: absolute;
+  inset: 0;
+  transition: transform 700ms ease;
+}
+
+.encyclopedia-stone-card:hover .encyclopedia-stone-card__texture {
+  transform: scale(1.06);
+}
+
+/* Temporary abstract material swatches. Replace with Mobin's approved stone photos when available. */
+.encyclopedia-stone-card__visual--marble {
+  background:
+    linear-gradient(118deg, transparent 0 34%, rgb(255 255 255 / 76%) 34.3% 35%, transparent 35.4% 100%),
+    linear-gradient(163deg, transparent 0 55%, rgb(166 157 143 / 32%) 55.2% 55.7%, transparent 56% 100%),
+    linear-gradient(35deg, #c9c1b4, #f3efe7 48%, #d7d0c4);
+}
+
+.encyclopedia-stone-card__visual--marble .encyclopedia-stone-card__texture {
+  background:
+    linear-gradient(151deg, transparent 0 43%, rgb(255 255 255 / 65%) 43.2% 43.7%, transparent 44% 100%),
+    linear-gradient(28deg, transparent 0 64%, rgb(151 143 131 / 24%) 64.2% 64.6%, transparent 65% 100%),
+    linear-gradient(120deg, rgb(255 255 255 / 22%), transparent 55%);
+}
+
+.encyclopedia-stone-card__visual--crystal {
+  background:
+    linear-gradient(135deg, transparent 0 38%, rgb(255 255 255 / 85%) 38.2% 39%, transparent 39.3% 100%),
+    linear-gradient(28deg, transparent 0 66%, rgb(141 151 155 / 25%) 66.2% 66.8%, transparent 67% 100%),
+    linear-gradient(145deg, #bfc9c9, #f4f5f1 52%, #d4d9d5);
+}
+
+.encyclopedia-stone-card__visual--crystal .encyclopedia-stone-card__texture {
+  background:
+    linear-gradient(72deg, transparent 0 47%, rgb(255 255 255 / 75%) 47.2% 47.8%, transparent 48% 100%),
+    linear-gradient(155deg, transparent 0 24%, rgb(126 139 142 / 20%) 24.2% 24.7%, transparent 25% 100%);
+}
+
+.encyclopedia-stone-card__visual--onyx {
+  background:
+    linear-gradient(145deg, transparent 0 29%, rgb(255 231 181 / 65%) 29.2% 30%, transparent 30.3% 100%),
+    linear-gradient(32deg, transparent 0 61%, rgb(91 53 26 / 35%) 61.2% 62%, transparent 62.3% 100%),
+    linear-gradient(125deg, #68472e, #d6ad70 48%, #8a5b36);
+}
+
+.encyclopedia-stone-card__visual--onyx .encyclopedia-stone-card__texture {
+  background:
+    linear-gradient(162deg, transparent 0 48%, rgb(255 236 195 / 50%) 48.2% 48.8%, transparent 49% 100%),
+    linear-gradient(18deg, transparent 0 73%, rgb(70 43 29 / 30%) 73.2% 73.7%, transparent 74% 100%);
+}
+
+.encyclopedia-stone-card__visual--granite {
+  background-color: #4a4b49;
+  background-image:
+    radial-gradient(circle at 18% 24%, rgb(238 235 226 / 60%) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 72% 68%, rgb(218 213 199 / 45%) 0 1px, transparent 2px),
+    radial-gradient(circle at 44% 78%, rgb(255 255 255 / 35%) 0 1px, transparent 1.7px),
+    radial-gradient(circle at 84% 20%, rgb(22 24 23 / 55%) 0 2px, transparent 2.8px),
+    linear-gradient(135deg, #676963, #333633);
+  background-size: 31px 29px, 37px 33px, 23px 27px, 41px 39px, auto;
+}
+
+.encyclopedia-stone-card__visual--granite .encyclopedia-stone-card__texture {
+  background-image:
+    radial-gradient(circle at 28% 42%, rgb(255 255 255 / 38%) 0 1px, transparent 1.8px),
+    radial-gradient(circle at 62% 19%, rgb(16 18 17 / 45%) 0 1.5px, transparent 2.2px),
+    radial-gradient(circle at 78% 76%, rgb(230 227 215 / 35%) 0 1px, transparent 1.8px);
+  background-size: 19px 21px, 29px 27px, 33px 31px;
+}
+
+@media (min-width: 640px) {
+  .encyclopedia-stone-card__visual {
+    height: 13.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .encyclopedia-stone-card__texture,
+  .encyclopedia-stone-card img {
+    transition: none;
+  }
+}

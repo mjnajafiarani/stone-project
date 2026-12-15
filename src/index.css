@@ -1,0 +1,137 @@
+
+@import "tailwindcss";
+
+/* =========================
+   Yekan Bakh Font
+========================= */
+
+@font-face {
+  font-family: "Yekan Bakh";
+  src: url("./assets/fonts/yekan/YekanBakh_FaNum_Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Yekan Bakh";
+  src: url("./assets/fonts/yekan/YekanBakh_FaNum_Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Yekan Bakh";
+  src: url("./assets/fonts/yekan/YekanBakh_FaNum_Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Yekan Bakh";
+  src: url("./assets/fonts/yekan/YekanBakh_FaNum_Heavy.woff") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* =========================
+   Vazirmatn Font
+========================= */
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("./assets/fonts/vazirmatn/Vazirmatn-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("./assets/fonts/vazirmatn/Vazirmatn-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("./assets/fonts/vazirmatn/Vazirmatn-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("./assets/fonts/vazirmatn/Vazirmatn-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* =========================
+   Design System
+========================= */
+
+@theme {
+  --color-sang-green: #153C32;
+  --color-sang-dark: #0E2620;
+  --color-sang-gold: #C5934C;
+  --color-sang-gold-light: #E0B46F;
+  --color-sang-cream: #F7F6F2;
+  --color-sang-text: #263B35;
+
+  --font-sans: "Yekan Bakh", "Vazirmatn", Tahoma, sans-serif;
+  --font-yekan: "Yekan Bakh", Tahoma, sans-serif;
+  --font-vazirmatn: "Vazirmatn", Tahoma, sans-serif;
+}
+
+
+/* =========================
+   Global Styles
+========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  direction: rtl;
+  background-color: #F7F6F2;
+  color: #263B35;
+
+  font-family: "Yekan Bakh", "Vazirmatn", Tahoma, sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+}
